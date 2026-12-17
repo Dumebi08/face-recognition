@@ -1,12 +1,4 @@
-"""
-Face recognition with OpenCV's pretrained models (YuNet finds faces, SFace compares them).
-
-Install:    pip install opencv-python numpy
-Add person: python face_recognition_app.py add "Ada"
-Recognise:  python face_recognition_app.py run
-"""
 import sys
-import urllib.request
 from pathlib import Path
 
 import cv2
@@ -21,7 +13,6 @@ THRESHOLD = 0.363  # cosine similarity; raise it to be stricter
 
 
 def get_model(path):
-    
     target = BASE / Path(path).name
     if not target.exists():
         print("Downloading", target.name, "...")
