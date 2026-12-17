@@ -1,0 +1,5 @@
+venv/
+known_faces/
+*.onnx
+*.part
+__pycache__/
